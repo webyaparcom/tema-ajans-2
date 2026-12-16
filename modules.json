@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2041,7 +2041,7 @@
           "ru": "Вымышленный год в кратком изложении"
         },
         "metin": {
-          "tr": "Karoya dokunun, ayrıntı açılsın. Kurgusal demo verileri.",
+          "tr": "Karoya dokunun, ayrıntı açılsın..",
           "en": "Tap a tile to open the detail. Fictional demo figures.",
           "ar": "المس البطاقة لتظهر التفاصيل. بيانات تجريبية افتراضية.",
           "de": "Tippen Sie auf eine Kachel, um Details zu öffnen. Fiktive Demodaten.",
@@ -2067,7 +2067,7 @@
           "ru": "Пять правил за нашим столом"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2807,7 +2807,7 @@
           "ru": "Пусть результат расскажут они"
         },
         "metin": {
-          "tr": "Kurgusal markalar ve kurgusal yorumlar; sayılar demo verisidir.",
+          "tr": "Kurgusal markalar ve kurgusal yorumlar; sayılar.",
           "en": "Fictional brands and fictional reviews; figures are demo data.",
           "ar": "علامات افتراضية وتعليقات افتراضية؛ الأرقام بيانات تجريبية.",
           "de": "Fiktive Marken und fiktive Bewertungen; die Zahlen sind Demo-Daten.",
@@ -2841,7 +2841,7 @@
           "ru": "Что говорят наши клиенты?"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية.",
           "de": "Fiktive Demo-Bewertungen.",
@@ -3744,7 +3744,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
